@@ -1,0 +1,10 @@
+.NAV{
+    display: flex;justify-content:left ;
+    
+}
+.opa {
+    background-color: green;
+    opacity: 0.4;
+    color: black;
+
+}
